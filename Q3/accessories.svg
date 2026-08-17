@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 600 600">
+
+    <rect width="600" height="600" fill="#d5c7a9"/>
+
+    <ellipse
+        cx="300"
+        cy="330"
+        rx="145"
+        ry="110"
+        fill="#754f3d"/>
+
+    <path
+        d="M180 310
+           C180 170 420 170 420 310"
+        stroke="#49382e"
+        stroke-width="28"
+        fill="none"/>
+
+    <circle
+        cx="300"
+        cy="330"
+        r="65"
+        fill="#b88969"/>
+
+    <rect
+        x="275"
+        y="350"
+        width="50"
+        height="75"
+        rx="8"
+        fill="#49382e"/>
+
+    <text
+        x="300"
+        y="550"
+        text-anchor="middle"
+        font-family="Georgia"
+        font-size="25"
+        letter-spacing="4"
+        fill="#5c493b">
+        ACCESSORIES
+    </text>
+
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 600 600">
+
+    <rect width="600" height="600" fill="#b8c3c2"/>
+
+    <circle
+        cx="300"
+        cy="175"
+        r="72"
+        fill="#ded2c7"/>
+
+    <path
+        d="M175 540
+           C185 365 225 290 300 290
+           C375 290 415 365 425 540 Z"
+        fill="#e9e3da"/>
+
+    <path
+        d="M210 300
+           L260 270
+           L300 340
+           L340 270
+           L390 300
+           L430 500
+           L170 500 Z"
+        fill="#303d40"/>
+
+    <path
+        d="M240 150
+           Q300 95 360 150
+           L350 190
+           L250 190 Z"
+        fill="#292d2e"/>
+
+    <text
+        x="300"
+        y="555"
+        text-anchor="middle"
+        font-family="Georgia"
+        font-size="28"
+        letter-spacing="6"
+        fill="#344144">
+        MEN
+    </text>
+
+</svg>

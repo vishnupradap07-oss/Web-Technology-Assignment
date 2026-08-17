@@ -1,0 +1,704 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: #f2f6f8;
+
+    color: #18252b;
+
+    line-height: 1.5;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    background: #102a43;
+
+    color: white;
+
+    padding: 20px 7%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+
+.logo {
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+}
+
+
+.logo-box {
+    width: 48px;
+
+    height: 48px;
+
+    background: #f4b942;
+
+    color: #102a43;
+
+    border-radius: 12px;
+
+    display: grid;
+
+    place-items: center;
+
+    font-weight: bold;
+}
+
+
+.logo h1 {
+    font-size: 22px;
+}
+
+
+.logo p {
+    color: #b8c7d4;
+
+    font-size: 12px;
+}
+
+
+.year {
+    text-align: right;
+
+    font-size: 11px;
+
+    color: #b8c7d4;
+}
+
+
+.year strong {
+    color: white;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container {
+    width: 92%;
+
+    max-width: 1200px;
+
+    margin: 40px auto;
+
+    display: grid;
+
+    grid-template-columns: 0.85fr 1.4fr;
+
+    gap: 30px;
+}
+
+
+/* =========================
+   INTRO SECTION
+========================= */
+
+.intro-section {
+    background: #102a43;
+
+    color: white;
+
+    padding: 32px;
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 18px 45px rgba(16, 42, 67, 0.18);
+}
+
+
+.badge {
+    display: inline-block;
+
+    padding: 7px 12px;
+
+    border-radius: 20px;
+
+    background: #f4b942;
+
+    color: #102a43;
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+}
+
+
+.intro-section h2 {
+    font-size: 38px;
+
+    line-height: 1.1;
+
+    margin: 20px 0 14px;
+}
+
+
+.intro-section h2 span {
+    color: #f4b942;
+}
+
+
+.intro-text {
+    color: #b8c7d4;
+
+    margin-bottom: 22px;
+}
+
+
+/* =========================
+   MEDIA CARDS
+========================= */
+
+.media-card {
+    background: #183b59;
+
+    border: 1px solid #31536d;
+
+    border-radius: 15px;
+
+    padding: 14px;
+
+    margin-top: 16px;
+}
+
+
+.media-card img {
+    width: 100%;
+
+    height: 170px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+    display: block;
+}
+
+
+.media-text {
+    padding-top: 12px;
+}
+
+
+.media-text h3 {
+    font-size: 15px;
+}
+
+
+.media-text p {
+    color: #b8c7d4;
+
+    font-size: 12px;
+}
+
+
+.media-card video {
+    width: 100%;
+
+    display: block;
+
+    border-radius: 9px;
+
+    margin-top: 10px;
+}
+
+
+.audio-card {
+    background: #f4b942;
+
+    color: #102a43;
+
+    padding: 17px;
+
+    margin-top: 16px;
+
+    border-radius: 15px;
+}
+
+
+.audio-card h3 {
+    font-size: 15px;
+}
+
+
+.audio-card p {
+    font-size: 12px;
+
+    margin: 4px 0 10px;
+}
+
+
+.audio-card audio {
+    width: 100%;
+}
+
+
+/* =========================
+   STEPS
+========================= */
+
+.steps {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 8px;
+
+    margin-top: 20px;
+}
+
+
+.steps div {
+    text-align: center;
+
+    background: #183b59;
+
+    border-radius: 10px;
+
+    padding: 10px;
+}
+
+
+.steps strong {
+    display: block;
+
+    color: #f4b942;
+}
+
+
+.steps span {
+    color: #b8c7d4;
+
+    font-size: 10px;
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+.form-section {
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 24px;
+
+    border: 1px solid #dbe4ea;
+
+    box-shadow:
+        0 18px 45px rgba(30, 50, 70, 0.08);
+}
+
+
+.form-title span {
+    color: #d18d12;
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    letter-spacing: 1.5px;
+}
+
+
+.form-title h2 {
+    font-size: 30px;
+
+    margin-top: 5px;
+}
+
+
+.form-title p {
+    color: #71808c;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   FIELDSET
+========================= */
+
+fieldset {
+    border: 1px solid #dce4e9;
+
+    border-radius: 14px;
+
+    padding: 20px;
+
+    margin-bottom: 18px;
+}
+
+
+legend {
+    padding: 0 8px;
+
+    color: #b8790d;
+
+    font-weight: bold;
+}
+
+
+/* =========================
+   FORM GRID
+========================= */
+
+.form-grid {
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 15px;
+}
+
+
+.field {
+    display: flex;
+
+    flex-direction: column;
+
+    margin-bottom: 14px;
+}
+
+
+.field > label {
+    font-size: 13px;
+
+    font-weight: bold;
+
+    color: #34434d;
+
+    margin-bottom: 6px;
+}
+
+
+/* =========================
+   INPUTS
+========================= */
+
+input,
+select,
+textarea {
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #ccd7de;
+
+    border-radius: 8px;
+
+    background: #fbfdfe;
+
+    color: #18252b;
+
+    font-size: 13px;
+
+    outline: none;
+
+    transition:
+        border-color 0.2s,
+        box-shadow 0.2s;
+}
+
+
+/* CSS3 pseudo-class selector */
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #d49a22;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(212, 154, 34, 0.13);
+
+    background: white;
+}
+
+
+/* Attribute selector */
+
+input[type="file"] {
+    padding: 8px;
+
+    background: #f5f8fa;
+}
+
+
+/* Range selector */
+
+input[type="range"] {
+    padding: 0;
+
+    accent-color: #d49a22;
+}
+
+
+/* =========================
+   RADIO
+========================= */
+
+.radio-group {
+    display: flex;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
+
+    margin-bottom: 12px;
+}
+
+
+.radio-group label {
+    display: flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    font-size: 13px;
+}
+
+
+.radio-group input {
+    width: auto;
+}
+
+
+/* =========================
+   DECLARATION
+========================= */
+
+.declaration {
+    background: #fff8e7;
+
+    border: 1px solid #f1d78d;
+
+    border-radius: 10px;
+
+    padding: 13px;
+
+    font-size: 12px;
+
+    margin-bottom: 18px;
+}
+
+
+.declaration input {
+    width: auto;
+
+    margin-right: 5px;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.buttons {
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 10px;
+}
+
+
+button {
+    border: none;
+
+    padding: 12px 20px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+    transition:
+        transform 0.2s,
+        background 0.2s;
+}
+
+
+.clear-btn {
+    background: #edf1f3;
+
+    color: #394952;
+}
+
+
+.submit-btn {
+    background: #d49a22;
+
+    color: #102a43;
+}
+
+
+.submit-btn:hover {
+    background: #bd8211;
+
+    transform: translateY(-2px);
+}
+
+
+.clear-btn:hover {
+    background: #dce3e7;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #102a43;
+
+    color: #b8c7d4;
+
+    text-align: center;
+
+    padding: 25px;
+
+    font-size: 12px;
+}
+
+
+footer strong {
+    color: white;
+}
+
+
+/* =========================
+   RESPONSIVE TABLET
+========================= */
+
+@media (max-width: 950px) {
+
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .intro-section {
+        order: 1;
+    }
+
+    .form-section {
+        order: 2;
+    }
+}
+
+
+/* =========================
+   RESPONSIVE MOBILE
+========================= */
+
+@media (max-width: 650px) {
+
+    .header {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 12px;
+    }
+
+
+    .year {
+        text-align: left;
+    }
+
+
+    .container {
+        width: 95%;
+
+        margin: 20px auto;
+    }
+
+
+    .intro-section {
+        padding: 23px;
+    }
+
+
+    .intro-section h2 {
+        font-size: 30px;
+    }
+
+
+    .form-section {
+        padding: 22px 17px;
+    }
+
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+
+    .buttons {
+        flex-direction: column;
+    }
+
+
+    button {
+        width: 100%;
+    }
+}
+
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 400px) {
+
+    .container {
+        width: 97%;
+    }
+
+
+    .intro-section h2 {
+        font-size: 27px;
+    }
+
+
+    .form-title h2 {
+        font-size: 25px;
+    }
+}

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Understanding the World Wide Web</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🌐 Understanding the World Wide Web</h1>
+        <p>Fundamental Concepts of Internet and Web Technology</p>
+    </header>
+
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#internet">Internet</a>
+        <a href="#network">Networks</a>
+        <a href="#url">URL</a>
+        <a href="#domain">Domain</a>
+        <a href="#browser">Browser & Server</a>
+        <a href="#working">Working</a>
+        <a href="#scripting">Scripting</a>
+    </nav>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- 1. Internet Overview -->
+        <section id="internet" class="card">
+
+            <h2>1. 🌐 Internet Overview</h2>
+
+            <p>
+                The Internet is a worldwide network that connects millions
+                of computers, smartphones, servers and other devices.
+                It allows users to communicate and share information
+                from different locations.
+            </p>
+
+            <div class="diagram internet-diagram">
+
+                <div class="device">💻<br>Computer</div>
+
+                <div class="arrow">↔</div>
+
+                <div class="cloud">
+                    ☁️<br>
+                    INTERNET
+                </div>
+
+                <div class="arrow">↔</div>
+
+                <div class="device">📱<br>Mobile</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 2. Network Concepts -->
+        <section id="network" class="card">
+
+            <h2>2. 🔗 Fundamental Computer Network Concepts</h2>
+
+            <p>
+                A computer network is a group of connected devices that
+                communicate and share data and resources.
+            </p>
+
+            <div class="network-grid">
+
+                <div class="concept">
+                    <h3>📡 IP Address</h3>
+                    <p>
+                        A unique address used to identify a device
+                        on a network.
+                    </p>
+                </div>
+
+                <div class="concept">
+                    <h3>📦 Packet</h3>
+                    <p>
+                        Data is divided into small units called packets
+                        before transmission.
+                    </p>
+                </div>
+
+                <div class="concept">
+                    <h3>🚦 Protocol</h3>
+                    <p>
+                        A set of rules used for communication between
+                        devices.
+                    </p>
+                </div>
+
+                <div class="concept">
+                    <h3>🔀 Router</h3>
+                    <p>
+                        A networking device that forwards data between
+                        different networks.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 3. URL -->
+        <section id="url" class="card">
+
+            <h2>3. 🔍 URL and its Structure</h2>
+
+            <p>
+                URL stands for <strong>Uniform Resource Locator</strong>.
+                It is the address used to locate a resource on the Internet.
+            </p>
+
+            <div class="url-box">
+                https://www.example.com/products/index.html
+            </div>
+
+            <div class="url-parts">
+
+                <div>
+                    <strong>https</strong>
+                    <span>Protocol</span>
+                </div>
+
+                <div>
+                    <strong>www.example.com</strong>
+                    <span>Domain Name</span>
+                </div>
+
+                <div>
+                    <strong>/products/</strong>
+                    <span>Path</span>
+                </div>
+
+                <div>
+                    <strong>index.html</strong>
+                    <span>Resource</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 4. Domain Name -->
+        <section id="domain" class="card">
+
+            <h2>4. 🏷️ Domain Name</h2>
+
+            <p>
+                A domain name is a human-readable name used to identify
+                a website on the Internet. It is easier to remember than
+                a numerical IP address.
+            </p>
+
+            <div class="domain-diagram">
+
+                <div class="domain-part">
+                    <strong>www</strong>
+                    <span>Subdomain</span>
+                </div>
+
+                <div class="domain-part">
+                    <strong>example</strong>
+                    <span>Domain</span>
+                </div>
+
+                <div class="domain-part">
+                    <strong>.com</strong>
+                    <span>Top-Level Domain</span>
+                </div>
+
+            </div>
+
+            <p class="example">
+                Example: <strong>www.example.com</strong>
+            </p>
+
+        </section>
+
+
+        <!-- 5. Browser and Server -->
+        <section id="browser" class="card">
+
+            <h2>5. 🌎 Web Browsers and Web Servers</h2>
+
+            <div class="browser-server">
+
+                <div class="side-box">
+                    <div class="big-icon">🌎</div>
+                    <h3>Web Browser</h3>
+
+                    <p>
+                        Software used by users to access and display
+                        websites.
+                    </p>
+
+                    <p>
+                        Examples: Chrome, Safari, Firefox and Edge.
+                    </p>
+                </div>
+
+                <div class="connection">
+                    <div>Request →</div>
+                    <div class="line"></div>
+                    <div>← Response</div>
+                </div>
+
+                <div class="side-box">
+                    <div class="big-icon">🖥️</div>
+                    <h3>Web Server</h3>
+
+                    <p>
+                        A computer or software that stores and delivers
+                        website resources to clients.
+                    </p>
+
+                    <p>
+                        It processes requests and sends responses.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 6. Working Principle -->
+        <section id="working" class="card">
+
+            <h2>6. ⚙️ Working Principle of a Website</h2>
+
+            <p>
+                When a user enters a website address, the browser sends
+                a request to the web server. The server processes the
+                request and sends the required resources back to the
+                browser.
+            </p>
+
+            <div class="flow">
+
+                <div class="flow-step">
+                    <span>1</span>
+                    👤<br>
+                    User
+                </div>
+
+                <div class="flow-arrow">→</div>
+
+                <div class="flow-step">
+                    <span>2</span>
+                    🌎<br>
+                    Browser
+                </div>
+
+                <div class="flow-arrow">→</div>
+
+                <div class="flow-step">
+                    <span>3</span>
+                    🖥️<br>
+                    Web Server
+                </div>
+
+                <div class="flow-arrow">→</div>
+
+                <div class="flow-step">
+                    <span>4</span>
+                    📄<br>
+                    Web Page
+                </div>
+
+            </div>
+
+            <ol class="steps">
+                <li>User enters a website URL.</li>
+                <li>The browser sends a request.</li>
+                <li>The web server receives and processes the request.</li>
+                <li>The server sends the required response.</li>
+                <li>The browser displays the webpage.</li>
+            </ol>
+
+        </section>
+
+
+        <!-- 7. Client vs Server -->
+        <section id="scripting" class="card">
+
+            <h2>7. 💻 Client-side vs Server-side Scripting</h2>
+
+            <div class="comparison">
+
+                <div class="script-box">
+
+                    <h3>💻 Client-side Scripting</h3>
+
+                    <ul>
+                        <li>Runs in the user's browser.</li>
+                        <li>Used to create interactive webpages.</li>
+                        <li>Usually executes after the page reaches the client.</li>
+                        <li>Common language: JavaScript.</li>
+                    </ul>
+
+                </div>
+
+
+                <div class="script-box">
+
+                    <h3>🖥️ Server-side Scripting</h3>
+
+                    <ul>
+                        <li>Runs on the web server.</li>
+                        <li>Processes requests and generates responses.</li>
+                        <li>Can interact with databases.</li>
+                        <li>Examples include PHP, Python, Java and Node.js.</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <table>
+
+                <tr>
+                    <th>Feature</th>
+                    <th>Client-side</th>
+                    <th>Server-side</th>
+                </tr>
+
+                <tr>
+                    <td>Execution</td>
+                    <td>Browser</td>
+                    <td>Server</td>
+                </tr>
+
+                <tr>
+                    <td>Main Purpose</td>
+                    <td>Interaction and presentation</td>
+                    <td>Processing and data handling</td>
+                </tr>
+
+                <tr>
+                    <td>Example</td>
+                    <td>JavaScript</td>
+                    <td>PHP / Python / Node.js</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h3>Web Technology – Assignment I</h3>
+
+        <p>
+            Understanding the Internet and World Wide Web
+        </p>
+
+        <p>
+            KPR Institute of Engineering and Technology
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

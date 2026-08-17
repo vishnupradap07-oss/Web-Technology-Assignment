@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 700 800">
+
+    <rect width="700" height="800" fill="#d8c2b1"/>
+
+    <circle
+        cx="350"
+        cy="260"
+        r="145"
+        fill="#e8d9cc"/>
+
+    <path
+        d="M205 750
+           C220 560 250 430 350 420
+           C450 430 480 560 495 750 Z"
+        fill="#f4eee5"/>
+
+    <path
+        d="M275 410
+           C275 360 300 330 350 330
+           C400 330 425 360 425 410
+           L455 650
+           L245 650 Z"
+        fill="#303637"/>
+
+    <path
+        d="M310 330
+           C320 300 380 300 390 330
+           L375 380
+           L325 380 Z"
+        fill="#c79a82"/>
+
+    <path
+        d="M275 430
+           L190 560
+           L250 590
+           L315 470 Z"
+        fill="#303637"/>
+
+    <path
+        d="M425 430
+           L510 560
+           L450 590
+           L385 470 Z"
+        fill="#303637"/>
+
+    <circle
+        cx="315"
+        cy="385"
+        r="5"
+        fill="#242320"/>
+
+    <circle
+        cx="385"
+        cy="385"
+        r="5"
+        fill="#242320"/>
+
+    <path
+        d="M330 420 Q350 432 370 420"
+        stroke="#242320"
+        stroke-width="4"
+        fill="none"/>
+
+    <text
+        x="350"
+        y="730"
+        text-anchor="middle"
+        font-family="Georgia"
+        font-size="26"
+        letter-spacing="8"
+        fill="#242320">
+        VÉRA
+    </text>
+
+</svg>

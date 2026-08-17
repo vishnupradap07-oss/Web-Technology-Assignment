@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Grade Calculator</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            background: linear-gradient(
+                135deg,
+                #dbeafe,
+                #ede9fe
+            );
+
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 550px;
+
+            background: white;
+
+            padding: 30px;
+
+            border-radius: 18px;
+
+            box-shadow:
+                0 15px 35px rgba(0, 0, 0, 0.12);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 8px;
+            color: #222;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .subject {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+
+            padding: 12px;
+
+            border: 1px solid #ccc;
+
+            border-radius: 8px;
+
+            font-size: 15px;
+        }
+
+        input:focus {
+            outline: none;
+
+            border-color: #6366f1;
+        }
+
+        button {
+            width: 100%;
+
+            padding: 13px;
+
+            margin-top: 10px;
+
+            border: none;
+
+            border-radius: 8px;
+
+            background: #4f46e5;
+
+            color: white;
+
+            font-size: 16px;
+
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #3730a3;
+        }
+
+        .result {
+            margin-top: 25px;
+
+            padding: 20px;
+
+            border-radius: 12px;
+
+            background: #f5f5ff;
+
+            display: none;
+        }
+
+        .result p {
+            margin: 10px 0;
+
+            font-size: 16px;
+        }
+
+        .pass {
+            color: green;
+            font-weight: bold;
+        }
+
+        .fail {
+            color: red;
+            font-weight: bold;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Grade Calculator</h1>
+
+        <p class="subtitle">
+            Enter marks for five subjects
+        </p>
+
+
+        <div class="subject">
+
+            <label for="subject1">
+                Subject 1
+            </label>
+
+            <input
+                type="number"
+                id="subject1"
+                min="0"
+                max="100"
+                placeholder="Enter marks">
+
+        </div>
+
+
+        <div class="subject">
+
+            <label for="subject2">
+                Subject 2
+            </label>
+
+            <input
+                type="number"
+                id="subject2"
+                min="0"
+                max="100"
+                placeholder="Enter marks">
+
+        </div>
+
+
+        <div class="subject">
+
+            <label for="subject3">
+                Subject 3
+            </label>
+
+            <input
+                type="number"
+                id="subject3"
+                min="0"
+                max="100"
+                placeholder="Enter marks">
+
+        </div>
+
+
+        <div class="subject">
+
+            <label for="subject4">
+                Subject 4
+            </label>
+
+            <input
+                type="number"
+                id="subject4"
+                min="0"
+                max="100"
+                placeholder="Enter marks">
+
+        </div>
+
+
+        <div class="subject">
+
+            <label for="subject5">
+                Subject 5
+            </label>
+
+            <input
+                type="number"
+                id="subject5"
+                min="0"
+                max="100"
+                placeholder="Enter marks">
+
+        </div>
+
+
+        <button onclick="calculateResult()">
+            Calculate Result
+        </button>
+
+
+        <div class="result" id="result">
+
+            <p>
+                <strong>Total:</strong>
+                <span id="total"></span>
+            </p>
+
+            <p>
+                <strong>Average:</strong>
+                <span id="average"></span>
+            </p>
+
+            <p>
+                <strong>Grade:</strong>
+                <span id="grade"></span>
+            </p>
+
+            <p>
+                <strong>Status:</strong>
+                <span id="status"></span>
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <script>
+
+        function calculateResult() {
+
+            let marks = [];
+
+            for (let i = 1; i <= 5; i++) {
+
+                let mark =
+                    Number(
+                        document.getElementById(
+                            "subject" + i
+                        ).value
+                    );
+
+                if (
+                    mark < 0 ||
+                    mark > 100 ||
+                    isNaN(mark)
+                ) {
+                    alert(
+                        "Please enter valid marks between 0 and 100."
+                    );
+
+                    return;
+                }
+
+                marks.push(mark);
+            }
+
+
+            let total = 0;
+
+
+            for (let i = 0; i < marks.length; i++) {
+
+                total = total + marks[i];
+
+            }
+
+
+            let average = total / 5;
+
+            let grade;
+
+
+            if (average >= 90) {
+
+                grade = "A+";
+
+            }
+            else if (average >= 80) {
+
+                grade = "A";
+
+            }
+            else if (average >= 70) {
+
+                grade = "B";
+
+            }
+            else if (average >= 60) {
+
+                grade = "C";
+
+            }
+            else if (average >= 50) {
+
+                grade = "D";
+
+            }
+            else {
+
+                grade = "F";
+
+            }
+
+
+            let passed = true;
+
+
+            for (let i = 0; i < marks.length; i++) {
+
+                if (marks[i] < 35) {
+
+                    passed = false;
+
+                    break;
+                }
+
+            }
+
+
+            let status;
+
+
+            if (passed) {
+
+                status = "PASS";
+
+                document.getElementById(
+                    "status"
+                ).className = "pass";
+
+            }
+            else {
+
+                status = "FAIL";
+
+                document.getElementById(
+                    "status"
+                ).className = "fail";
+
+            }
+
+
+            document.getElementById(
+                "total"
+            ).textContent = total + " / 500";
+
+
+            document.getElementById(
+                "average"
+            ).textContent = average.toFixed(2);
+
+
+            document.getElementById(
+                "grade"
+            ).textContent = grade;
+
+
+            document.getElementById(
+                "status"
+            ).textContent = status;
+
+
+            document.getElementById(
+                "result"
+            ).style.display = "block";
+
+        }
+
+    </script>
+
+</body>
+
+</html>

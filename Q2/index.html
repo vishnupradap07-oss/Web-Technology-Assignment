@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaEdge Student Admission</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <div class="logo-box">NE</div>
+
+            <div>
+                <h1>NovaEdge</h1>
+                <p>Student Admission Portal</p>
+            </div>
+        </div>
+
+        <div class="year">
+            ADMISSIONS<br>
+            <strong>2026 - 2027</strong>
+        </div>
+    </header>
+
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- Left Information Section -->
+        <section class="intro-section">
+
+            <span class="badge">ADMISSION OPEN</span>
+
+            <h2>
+                Shape your
+                <span>future today.</span>
+            </h2>
+
+            <p class="intro-text">
+                Complete the admission form and take the
+                first step towards your academic journey.
+            </p>
+
+
+            <!-- Image -->
+            <div class="media-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=900&q=80"
+                    alt="College campus">
+
+                <div class="media-text">
+                    <h3>Explore Our Campus</h3>
+
+                    <p>
+                        A modern learning environment designed
+                        for innovation and growth.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- Video -->
+            <div class="media-card">
+
+                <h3>🎬 Campus Introduction</h3>
+
+                <video controls>
+
+                    <source
+                        src="https://www.w3schools.com/html/mov_bbb.mp4"
+                        type="video/mp4">
+
+                    Your browser does not support video.
+
+                </video>
+
+            </div>
+
+
+            <!-- Audio -->
+            <div class="audio-card">
+
+                <h3>🎧 Admission Information</h3>
+
+                <p>
+                    Listen to a short admission message.
+                </p>
+
+                <audio controls>
+
+                    <source
+                        src="https://www.w3schools.com/html/horse.ogg"
+                        type="audio/ogg">
+
+                    Your browser does not support audio.
+
+                </audio>
+
+            </div>
+
+
+            <!-- Steps -->
+            <div class="steps">
+
+                <div>
+                    <strong>01</strong>
+                    <span>Apply</span>
+                </div>
+
+                <div>
+                    <strong>02</strong>
+                    <span>Review</span>
+                </div>
+
+                <div>
+                    <strong>03</strong>
+                    <span>Enroll</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Form Section -->
+        <section class="form-section">
+
+            <div class="form-title">
+
+                <span>STUDENT APPLICATION</span>
+
+                <h2>Admission Form</h2>
+
+                <p>
+                    Enter your details accurately.
+                </p>
+
+            </div>
+
+
+            <form>
+
+
+                <!-- Personal Information -->
+                <fieldset>
+
+                    <legend>Personal Information</legend>
+
+
+                    <div class="form-grid">
+
+                        <div class="field">
+
+                            <label for="name">
+                                Full Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                placeholder="Enter full name"
+                                required>
+
+                        </div>
+
+
+                        <div class="field">
+
+                            <label for="dob">
+                                Date of Birth
+                            </label>
+
+                            <input
+                                type="date"
+                                id="dob"
+                                required>
+
+                        </div>
+
+
+                        <div class="field">
+
+                            <label for="email">
+                                Email
+                            </label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                placeholder="student@email.com"
+                                required>
+
+                        </div>
+
+
+                        <div class="field">
+
+                            <label for="phone">
+                                Mobile Number
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="phone"
+                                placeholder="10 digit number"
+                                pattern="[0-9]{10}"
+                                required>
+
+                        </div>
+
+
+                        <div class="field">
+
+                            <label for="password">
+                                Create Password
+                            </label>
+
+                            <input
+                                type="password"
+                                id="password"
+                                placeholder="Minimum 6 characters"
+                                minlength="6"
+                                required>
+
+                        </div>
+
+
+                        <div class="field">
+
+                            <label for="photo">
+                                Upload Photo
+                            </label>
+
+                            <input
+                                type="file"
+                                id="photo"
+                                accept="image/*">
+
+                        </div>
+
+                    </div>
+
+                </fieldset>
+
+
+                <!-- Gender and Course -->
+                <fieldset>
+
+                    <legend>Academic Preference</legend>
+
+
+                    <div class="field">
+
+                        <label>Gender</label>
+
+                        <div class="radio-group">
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="gender"
+                                    value="male">
+                                Male
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="gender"
+                                    value="female">
+                                Female
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="gender"
+                                    value="other">
+                                Other
+                            </label>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-grid">
+
+                        <div class="field">
+
+                            <label for="course">
+                                Preferred Course
+                            </label>
+
+                            <select id="course">
+
+                                <option>
+                                    Select Course
+                                </option>
+
+                                <option>
+                                    Computer Science
+                                </option>
+
+                                <option>
+                                    Information Technology
+                                </option>
+
+                                <option>
+                                    Artificial Intelligence
+                                </option>
+
+                                <option>
+                                    Electronics & Communication
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="field">
+
+                            <label for="month">
+                                Preferred Joining Month
+                            </label>
+
+                            <input
+                                type="month"
+                                id="month">
+
+                        </div>
+
+                    </div>
+
+                </fieldset>
+
+
+                <!-- Academic Details -->
+                <fieldset>
+
+                    <legend>Academic Details</legend>
+
+
+                    <div class="form-grid">
+
+                        <div class="field">
+
+                            <label for="school">
+                                Previous Institution
+                            </label>
+
+                            <input
+                                type="text"
+                                id="school"
+                                placeholder="School / College name">
+
+                        </div>
+
+
+                        <div class="field">
+
+                            <label for="percentage">
+                                Previous Percentage
+                            </label>
+
+                            <input
+                                type="number"
+                                id="percentage"
+                                min="0"
+                                max="100"
+                                placeholder="0 - 100">
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label for="interest">
+                            Technology Interest Level
+                        </label>
+
+                        <input
+                            type="range"
+                            id="interest"
+                            min="1"
+                            max="10"
+                            value="7">
+
+                    </div>
+
+                </fieldset>
+
+
+                <!-- Address -->
+                <fieldset>
+
+                    <legend>Contact Address</legend>
+
+                    <div class="field">
+
+                        <label for="address">
+                            Complete Address
+                        </label>
+
+                        <textarea
+                            id="address"
+                            rows="4"
+                            placeholder="Enter your complete address"
+                            required></textarea>
+
+                    </div>
+
+                </fieldset>
+
+
+                <!-- Declaration -->
+                <div class="declaration">
+
+                    <label>
+
+                        <input
+                            type="checkbox"
+                            required>
+
+                        I confirm that the information provided
+                        is correct.
+
+                    </label>
+
+                </div>
+
+
+                <!-- Buttons -->
+                <div class="buttons">
+
+                    <button
+                        type="reset"
+                        class="clear-btn">
+                        Clear
+                    </button>
+
+                    <button
+                        type="submit"
+                        class="submit-btn">
+                        Submit Application →
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <strong>NovaEdge Student Admission Portal</strong>
+
+        <p>
+            Learn • Innovate • Achieve
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
